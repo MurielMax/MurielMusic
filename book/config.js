@@ -27,10 +27,10 @@
 
 
 window.MM_UPDATE = {
-  "version": "2.5.23",
-  "build": 241,
-  "notes": "[新增]「我的 → 高级」新增「桌面悬浮窗」开关（默认开）：关闭后完全不响应任何广播悬浮，不再被桌面嵌入卡片运行[优化]原「桌面悬浮窗」开关更名为「迷你悬浮窗」[新增]嵌入悬浮窗适配：支持把整个主页搬进桌面卡片悬浮运行，按卡片宽高自动切换横屏三栏 / 竖屏单栏布局[新增]「我的」新增「横竖屏模式」设置：自动（跟随屏幕/悬浮窗尺寸）/ 竖屏 / 横屏，默认自动；长按主页圆图标也可切换[修复]修复悬浮时主页顶部留白过大、竖屏不自适应、部分设备只显示背景等问题",
-  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.5.23/Muriel._2.5.23.apk",
+  "version": "2.5.24",
+  "build": 278,
+  "notes": "[新增]「我的 → 外观」全局字体大小与歌词字体大小调整",
+  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.5.24/Muriel._2.5.24.apk",
   "force": false,
   "showCheckUpdate": false,
   "YMAppKey": "6af5d4256545637cd656d3d0",
