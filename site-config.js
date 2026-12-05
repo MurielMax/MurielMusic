@@ -20,7 +20,7 @@ window.MM_CONFIG = {
 
   /* —— 版本与构建（每次发版改这里） —— */
   version: "2.6.3",            // 版本号：页面所有 vX.Y.Z 处（v2.3.14 已回退未发布，跳过）
-  build:   303,                // versionCode：标签与页脚的「build N」（v2.5.0 下载链路修复 + 弹窗配色 + 网易云/酷我歌单直连）
+  build:   305,                // versionCode：标签与页脚的「build N」（v2.5.0 下载链路修复 + 弹窗配色 + 网易云/酷我歌单直连）
   pkg:     "com.muriel.music", // 应用包名：页脚展示
 
 
@@ -37,8 +37,8 @@ window.MM_CONFIG = {
 
 
   /* —— Android 4.2 兼容版（mini）：与主线功能一致，minSdk 17，走过时设备 —— */
-  miniVersion: "2.6.2",                          // 兼容版版本号（与主线 2.5.12 同步）
-  miniBuild:   301,                                    // 兼容版 versionCode（与主线对齐，覆盖安装）
+  miniVersion: "2.6.3",                          // 兼容版版本号（与主线 2.5.12 同步）
+  miniBuild:   305,                                    // 兼容版 versionCode（与主线对齐，覆盖安装）
   miniApkSize: 1.57,                                   // 兼容版 APK 大小（MB），仅文案展示
   miniApkUrl:  "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.6.3/MurielMusic_v2.6.3.apk", // 兼容版 APK 下载地址
   miniSrcUrl:  "",     // 兼容版源码包地址
