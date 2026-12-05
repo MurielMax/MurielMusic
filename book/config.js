@@ -27,10 +27,18 @@
 
 
 window.MM_UPDATE = {
-  "version": "2.5.24",
-  "build": 278,
-  "notes": "[新增]「我的 → 外观」全局字体大小与歌词字体大小调整",
-  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.5.24/Muriel._2.5.24.apk",
+  "version": "2.6.2",
+  "build": 301,
+  "notes": "[新增] 清理缓存：关于页新增入口，显示占用并可一键清理
+[新增] 本地音乐封面：播放时读取文件内嵌专辑图，没有则联网补一张（默认关闭）
+[修复] 修复网易云、酷狗歌曲大量没有真实封面的问题
+[修复] 修复唱片换盘动画偶尔播两遍的问题
+[修复] 修复弹窗留白被染成灰色块的问题
+[优化] 封面预取只针对下一首，切歌更快更省流量
+[优化] 榜单选择弹窗与榜单卡显示优化
+直接覆盖安装即可（Android 4.2+，无需卸载）",
+  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.6.2/MurielMusic_v2.6.2.apk",
+  "apkSha256": "",
   "force": false,
   "showCheckUpdate": false,
   "YMAppKey": "6af5d4256545637cd656d3d0",
