@@ -27,10 +27,10 @@
 
 
 window.MM_UPDATE = {
-  "version": "2.7.1",
-  "build": 498,
+  "version": "2.7.5",
+  "build": 508,
   "notes": "【新增】迷你悬浮窗新增「歌词模式」：在「我的 → 悬浮窗布局」中可在播放器/歌词两种模式间切换。歌词模式常态只显示当前歌词一行，点击展开为焦点态（歌词+进度+控制键+收藏+播放模式），点击外部自动收起。\n【新增】新增沉浸式播放页：全屏网页视觉（20 种风格 × 8 套布局可切换、动效律动），音乐、歌词、进度、频谱全部使用真实播放数据。播放页右上角新增自绘全屏按钮进入，沉浸页右上角有退出全屏按钮关闭；低版本系统自动隐藏。\n【新增】昼夜自动皮肤：点当前皮肤在「正常 → 白天 → 黑夜」间循环；把一套标为白天、另一套会自动标为黑夜，配成一对。有三种标记的皮肤都算选中。\n【修复】修复已知问题，具体查看关于中的更新记录",
-  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.7.1/MurielMusic_v2.7.1.apk",
+  "apkUrl": "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.7.5/MurielMusic_v2.7.5.apk",
   "apkSha256": "",
   "force": false,
   "showCheckUpdate": false,
