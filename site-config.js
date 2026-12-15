@@ -32,7 +32,7 @@ window.MM_CONFIG = {
 
 
   /* —— 下载链接（升级时改成新文件名 / 新地址） —— */
-  apkUrl: "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.8.3.28/MurielMusic_v2.8.3.28.apk", // APK 下载地址
+  apkUrl: "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.8.3.27/MurielMusic_v2.8.3.28.apk", // APK 下载地址
   srcUrl: "",     // 源码包下载地址
 
 
@@ -40,7 +40,7 @@ window.MM_CONFIG = {
   miniVersion: "2.8.3.28",                          // 兼容版版本号（与主线 2.5.12 同步）
   miniBuild:   726,                                    // 兼容版 versionCode（与主线对齐，覆盖安装）
   miniApkSize: 1.72,                                   // 兼容版 APK 大小（MB），仅文案展示
-  miniApkUrl:  "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.8.3.28/MurielMusic_v2.8.3.28.apk", // 兼容版 APK 下载地址
+  miniApkUrl:  "https://v4.gh-proxy.org/https://github.com/MurielMax/MurielMusic/releases/download/Muriel%E9%9F%B3%E4%B9%90v2.8.3.27/MurielMusic_v2.8.3.28.apk", // 兼容版 APK 下载地址
   miniSrcUrl:  "",     // 兼容版源码包地址
 
 
